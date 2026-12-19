@@ -46,7 +46,7 @@ A personal learning repository for the IBM Data Analyst Professional Certificate
 | SQL for Data Science | ✅ Completed |
 | Data Visualization | ✅ Completed |
 | Dashboards & Cognos | ✅ Completed |
-| Capstone Project | 🟡 In Progress |
+| Capstone Project | ✅ Completed |
 
 ---
 
